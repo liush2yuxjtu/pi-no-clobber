@@ -1,0 +1,41 @@
+{
+  "description": "Zero-config cross-terminal TTL file leases and multi-agent edit collision shield for Pi Coding Agent. Prevents parallel AI coding terminals from silently overwriting each other's files.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "file-lease",
+    "ttl-lock",
+    "file-lock",
+    "collision-guard",
+    "multi-agent",
+    "parallel-agents",
+    "cross-terminal",
+    "concurrency",
+    "ai-coding",
+    "no-clobber"
+  ],
+  "homepage": "https://github.com/liush2yuxjtu/pi-no-clobber#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liush2yuxjtu/pi-no-clobber.git"
+  },
+  "bugs": {
+    "url": "https://github.com/liush2yuxjtu/pi-no-clobber/issues"
+  },
+  "files": [
+    "src/",
+    "assets/",
+    "docs/",
+    "README.md",
+    "llms.txt",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/extension.ts"
+    ],
+    "image": "https://raw.githubusercontent.com/liush2yuxjtu/pi-no-clobber/main/assets/preview.png"
+  }
+}

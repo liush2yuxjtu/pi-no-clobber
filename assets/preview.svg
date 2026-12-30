@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="pi-no-clobber split terminal preview: Terminal A holds an active TTL file lease on src/auth.ts while Terminal B is cleanly guarded from clobbering it.">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="50%" stop-color="#0D1320"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <radialGradient id="glowGreen" cx="25%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRed" cx="76%" cy="52%" r="36%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shieldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="termHeader" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#192234"/>
+      <stop offset="100%" stop-color="#141C2B"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.28"/>
+    </pattern>
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+    <filter id="badgeShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1280" height="640" fill="url(#bgGrad)"/>
+  <rect width="1280" height="640" fill="url(#dotGrid)"/>
+  <rect width="1280" height="640" fill="url(#glowGreen)"/>
+  <rect width="1280" height="640" fill="url(#glowRed)"/>
+
+  <!-- Subtle outer frame -->
+  <rect x="0.5" y="0.5" width="1279" height="639" fill="none" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Top Header -->
+  <g transform="translate(44, 28)">
+    <!-- Brand Shield Icon -->
+    <rect x="0" y="2" width="52" height="52" rx="13" fill="#0F172A" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.5"/>
+    <path d="M26 12 L39 17.2 V27.4 C39 35.4 33.4 41.8 26 44.6 C18.6 41.8 13 35.4 13 27.4 V17.2 Z" fill="url(#shieldGrad)" fill-opacity="0.18" stroke="#34D399" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="21.5" y="26.5" width="9" height="7.5" rx="2" fill="#34D399"/>
+    <path d="M23.2 26.5 V23.8 C23.2 22.1 24.4 20.8 26 20.8 C27.6 20.8 28.8 22.1 28.8 23.8 V26.5" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Title & Subtitle -->
+    <text x="68" y="27" fill="#F8FAFC" font-family="'SF Pro Display', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">pi-no-clobber</text>
+    <text x="68" y="51" fill="#94A3B8" font-family="'SF Pro Text', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="400">Zero-config cross-terminal TTL file leases &amp; edit collision shield for Pi</text>
+
+    <!-- Install Command Pill -->
+    <g transform="translate(812, 7)">
+      <rect x="0" y="0" width="380" height="44" rx="11" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+      <rect x="1" y="1" width="378" height="42" rx="10" fill="#10B981" fill-opacity="0.04"/>
+      <text x="18" y="27" fill="#34D399" font-family="'SF Mono', 'JetBrains Mono', Menlo, Monaco, monospace" font-size="15" font-weight="600">$</text>
+      <text x="37" y="27" fill="#E2E8F0" font-family="'SF Mono', 'JetBrains Mono', Menlo, Monaco, monospace" font-size="15" font-weight="500">pi install npm:pi-no-clobber</text>
+      <rect x="318" y="11" width="48" height="22" rx="6" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="342" y="26" text-anchor="middle" fill="#6EE7B7" font-family="'SF Pro Text', -apple-system, sans-serif" font-size="11" font-weight="600">MIT</text>
+    </g>
+  </g>
+
+  <!-- ==================== LEFT TERMINAL (TERMINAL A - HOLDER) ==================== -->
+  <g transform="translate(44, 108)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="570" height="442" rx="14" fill="#0F1624" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.4"/>
+
+    <!-- Window Header -->
+    <path d="M14 0 H556 A14 14 0 0 1 570 14 V44 H0 V14 A14 14 0 0 1 14 0 Z" fill="url(#termHeader)"/>
+    <line x1="0" y1="44" x2="570" y2="44" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="20" cy="22" r="5.5" fill="#EF4444" opacity="0.85"/>
+    <circle cx="38" cy="22" r="5.5" fill="#F59E0B" opacity="0.85"/>
+    <circle cx="56" cy="22" r="5.5" fill="#10B981" opacity="0.85"/>
+
+    <text x="76" y="26.5" fill="#E2E8F0" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="13" font-weight="600">Terminal A</text>
+    <text x="163" y="26.5" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5">· pi (auth-refactor)</text>
+
+    <!-- Status Pill -->
+    <rect x="424" y="10" width="130" height="24" rx="12" fill="#064E3B" stroke="#10B981" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="440" cy="22" r="4" fill="#34D399"/>
+    <text x="451" y="26" fill="#A7F3D0" font-family="'SF Pro Text', -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4">LEASE ACTIVE</text>
+
+    <!-- Metadata Bar -->
+    <rect x="1" y="45" width="568" height="32" fill="#111A2B"/>
+    <line x1="0" y1="77" x2="570" y2="77" stroke="#1E293B" stroke-width="1"/>
+    <text x="20" y="65" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12">branch:</text>
+    <text x="74" y="65" fill="#7DD3FC" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12" font-weight="600">feat/oauth-pkce</text>
+    <text x="210" y="65" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12">pid:</text>
+    <text x="242" y="65" fill="#E2E8F0" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12" font-weight="600">48210</text>
+    <text x="308" y="65" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12">ttl:</text>
+    <text x="340" y="65" fill="#34D399" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12" font-weight="700">114s remaining</text>
+
+    <!-- Terminal Body -->
+    <!-- Prompt -->
+    <text x="20" y="108" fill="#34D399" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="13.5" font-weight="700">❯</text>
+    <text x="38" y="108" fill="#F8FAFC" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="13.5" font-weight="600">edit ./src/auth.ts</text>
+    <rect x="204" y="92" width="106" height="22" rx="6" fill="#1E293B"/>
+    <text x="257" y="107" text-anchor="middle" fill="#94A3B8" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="11">relative path</text>
+
+    <!-- Lease Acquired Box -->
+    <rect x="20" y="124" width="530" height="118" rx="10" fill="#064E3B" fill-opacity="0.22" stroke="#10B981" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="36" y="148" fill="#34D399" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="13" font-weight="700">✓ [pi-no-clobber] Lease acquired</text>
+
+    <text x="36" y="173" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5">Norm Key</text>
+    <text x="116" y="173" fill="#F8FAFC" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5" font-weight="600">/repo/src/auth.ts</text>
+
+    <text x="36" y="196" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5">Owner</text>
+    <text x="116" y="196" fill="#A7F3D0" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5">auth-refactor · PID 48210 · feat/oauth-pkce</text>
+
+    <text x="36" y="219" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5">TTL</text>
+    <text x="116" y="219" fill="#CBD5E1" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5">120s (auto-renewed on edit · freed on exit)</text>
+
+    <!-- Live Diff Snippet -->
+    <rect x="20" y="256" width="530" height="122" rx="10" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="34" y="278" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="11.5">Applying edit to src/auth.ts</text>
+    <rect x="21" y="288" width="528" height="24" fill="#F43F5E" fill-opacity="0.11"/>
+    <text x="34" y="304" fill="#FDA4AF" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5">- const verifier = rawToken;</text>
+    <rect x="21" y="314" width="528" height="24" fill="#10B981" fill-opacity="0.13"/>
+    <text x="34" y="330" fill="#6EE7B7" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5">+ const verifier = await createPkceVerifier(32);</text>
+    <rect x="21" y="340" width="528" height="24" fill="#10B981" fill-opacity="0.13"/>
+    <text x="34" y="356" fill="#6EE7B7" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5">+ return verifySession(verifier, state);</text>
+
+    <!-- Footer Status Bar inside Terminal A -->
+    <line x1="0" y1="398" x2="570" y2="398" stroke="#1E293B" stroke-width="1"/>
+    <path d="M0 399 H570 V428 A14 14 0 0 1 556 442 H14 A14 14 0 0 1 0 428 Z" fill="#0B111D"/>
+    <circle cx="22" cy="420" r="4" fill="#34D399"/>
+    <text x="34" y="424" fill="#A7F3D0" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12" font-weight="600">1 active lease</text>
+    <text x="158" y="424" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12">·  /lanes status  ·  auto-renew ON</text>
+  </g>
+
+  <!-- ==================== CENTER CONNECTOR SHIELD ==================== -->
+  <g>
+    <line x1="614" y1="312" x2="666" y2="312" stroke="#F43F5E" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="4 4"/>
+    <circle cx="640" cy="312" r="22" fill="#0F172A" stroke="#334155" stroke-width="1.5" filter="url(#badgeShadow)"/>
+    <circle cx="640" cy="312" r="17" fill="#F43F5E" fill-opacity="0.16" stroke="#FB7185" stroke-width="1.5"/>
+    <path d="M640 301 L649 304.6 V311.6 C649 317.2 645.1 321.5 640 323.5 C634.9 321.5 631 317.2 631 311.6 V304.6 Z" fill="none" stroke="#FDA4AF" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M636.5 312.2 L643.5 312.2" stroke="#FDA4AF" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- ==================== RIGHT TERMINAL (TERMINAL B - BLOCKED) ==================== -->
+  <g transform="translate(666, 108)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="570" height="442" rx="14" fill="#0F1624" stroke="#F43F5E" stroke-opacity="0.55" stroke-width="1.4"/>
+
+    <!-- Window Header -->
+    <path d="M14 0 H556 A14 14 0 0 1 570 14 V44 H0 V14 A14 14 0 0 1 14 0 Z" fill="url(#termHeader)"/>
+    <line x1="0" y1="44" x2="570" y2="44" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="20" cy="22" r="5.5" fill="#EF4444" opacity="0.85"/>
+    <circle cx="38" cy="22" r="5.5" fill="#F59E0B" opacity="0.85"/>
+    <circle cx="56" cy="22" r="5.5" fill="#10B981" opacity="0.85"/>
+
+    <text x="76" y="26.5" fill="#E2E8F0" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="13" font-weight="600">Terminal B</text>
+    <text x="163" y="26.5" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5">· pi (fix-cors)</text>
+
+    <!-- Status Pill -->
+    <rect x="418" y="10" width="136" height="24" rx="12" fill="#4C0519" stroke="#F43F5E" stroke-opacity="0.65" stroke-width="1"/>
+    <rect x="431" y="18" width="8" height="8" rx="1.5" fill="#FB7185"/>
+    <text x="446" y="26" fill="#FECDD3" font-family="'SF Pro Text', -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4">WRITE BLOCKED</text>
+
+    <!-- Metadata Bar -->
+    <rect x="1" y="45" width="568" height="32" fill="#111A2B"/>
+    <line x1="0" y1="77" x2="570" y2="77" stroke="#1E293B" stroke-width="1"/>
+    <text x="20" y="65" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12">branch:</text>
+    <text x="74" y="65" fill="#C4B5FD" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12" font-weight="600">fix/cors-headers</text>
+    <text x="214" y="65" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12">pid:</text>
+    <text x="246" y="65" fill="#E2E8F0" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12" font-weight="600">49104</text>
+    <text x="312" y="65" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12">guard:</text>
+    <text x="362" y="65" fill="#FB7185" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12" font-weight="700">collision caught</text>
+
+    <!-- Terminal Body -->
+    <!-- Prompt -->
+    <text x="20" y="108" fill="#FB7185" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="13.5" font-weight="700">❯</text>
+    <text x="38" y="108" fill="#F8FAFC" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="13.5" font-weight="600">write /repo/src/auth.ts</text>
+    <rect x="244" y="92" width="110" height="22" rx="6" fill="#1E293B"/>
+    <text x="299" y="107" text-anchor="middle" fill="#94A3B8" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="11">absolute path</text>
+
+    <!-- Blocked Guard Alert Box -->
+    <rect x="20" y="122" width="530" height="184" rx="10" fill="#4C0519" fill-opacity="0.32" stroke="#F43F5E" stroke-opacity="0.6" stroke-width="1.2"/>
+    <text x="36" y="148" fill="#FB7185" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="13.5" font-weight="700">⊘ COLLISION GUARD — WRITE BLOCKED</text>
+
+    <text x="36" y="175" fill="#94A3B8" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5">File</text>
+    <text x="116" y="175" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5"><tspan fill="#F8FAFC" font-weight="600">/repo/src/auth.ts</tspan><tspan fill="#FDA4AF" font-size="11.5">  (matched ./src/auth.ts)</tspan></text>
+
+    <text x="36" y="200" fill="#94A3B8" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5">Session</text>
+    <text x="116" y="200" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5"><tspan fill="#FECDD3" font-weight="600">auth-refactor</tspan><tspan fill="#94A3B8">  ·  PID </tspan><tspan fill="#F8FAFC" font-weight="600">48210</tspan></text>
+
+    <text x="36" y="225" fill="#94A3B8" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5">Branch</text>
+    <text x="116" y="225" fill="#7DD3FC" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5" font-weight="600">feat/oauth-pkce</text>
+
+    <text x="36" y="250" fill="#94A3B8" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5">TTL Left</text>
+    <text x="116" y="250" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5"><tspan fill="#FCD34D" font-weight="700">114s</tspan><tspan fill="#94A3B8" font-size="12">  (auto-reclaims if PID 48210 exits)</tspan></text>
+
+    <!-- TTL Countdown Progress Bar -->
+    <rect x="36" y="268" width="496" height="8" rx="4" fill="#1E293B"/>
+    <rect x="36" y="268" width="470" height="8" rx="4" fill="#F59E0B"/>
+    <text x="36" y="294" fill="#94A3B8" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="11">114s / 120s TTL active</text>
+    <text x="532" y="294" text-anchor="end" fill="#6EE7B7" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="11">PID 48210 alive ✓</text>
+
+    <!-- Next Action Guidance -->
+    <rect x="20" y="320" width="530" height="64" rx="10" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="36" y="345" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5"><tspan fill="#38BDF8">→ </tspan><tspan fill="#CBD5E1">Agent inspects </tspan><tspan fill="#7DD3FC" font-weight="600">check_file_leases</tspan><tspan fill="#CBD5E1"> and pivots safely</tspan></text>
+    <text x="36" y="369" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12.5"><tspan fill="#F59E0B">→ </tspan><tspan fill="#94A3B8">Manual override: </tspan><tspan fill="#FDE68A">/lanes force-unlock src/auth.ts</tspan></text>
+
+    <!-- Footer Status Bar inside Terminal B -->
+    <line x1="0" y1="398" x2="570" y2="398" stroke="#1E293B" stroke-width="1"/>
+    <path d="M0 399 H570 V428 A14 14 0 0 1 556 442 H14 A14 14 0 0 1 0 428 Z" fill="#0B111D"/>
+    <text x="20" y="424" fill="#FB7185" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12" font-weight="600">⊘ 1 collision prevented</text>
+    <text x="204" y="424" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, monospace" font-size="12">·  0 bytes clobbered  ·  0 deadlocks</text>
+  </g>
+
+  <!-- ==================== BOTTOM FEATURE STRIP ==================== -->
+  <g transform="translate(44, 576)">
+    <!-- Pill 1 -->
+    <rect x="0" y="0" width="382" height="38" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="20" cy="19" r="4" fill="#34D399"/>
+    <text x="34" y="23.5" fill="#E2E8F0" font-family="'SF Pro Text', -apple-system, sans-serif" font-size="12.5" font-weight="600">Normalized Path Keys</text>
+    <text x="364" y="23.5" text-anchor="end" fill="#94A3B8" font-family="'SF Mono', Menlo, monospace" font-size="11.5">./src/a.ts ≡ /abs/src/a.ts</text>
+
+    <!-- Pill 2 -->
+    <rect x="405" y="0" width="382" height="38" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="425" cy="19" r="4" fill="#F59E0B"/>
+    <text x="439" y="23.5" fill="#E2E8F0" font-family="'SF Pro Text', -apple-system, sans-serif" font-size="12.5" font-weight="600">Expiring TTL + Dead-PID Reclaim</text>
+    <text x="769" y="23.5" text-anchor="end" fill="#94A3B8" font-family="'SF Pro Text', -apple-system, sans-serif" font-size="11.5">Zero deadlocks</text>
+
+    <!-- Pill 3 -->
+    <rect x="810" y="0" width="382" height="38" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="830" cy="19" r="4" fill="#38BDF8"/>
+    <text x="844" y="23.5" fill="#E2E8F0" font-family="'SF Pro Text', -apple-system, sans-serif" font-size="12.5" font-weight="600">Zero-Config Pi Extension</text>
+    <text x="1174" y="23.5" text-anchor="end" fill="#94A3B8" font-family="'SF Mono', Menlo, monospace" font-size="11.5">/lanes · 0 deps</text>
+  </g>
+</svg>
